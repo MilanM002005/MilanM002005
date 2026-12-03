@@ -1,93 +1,173 @@
-
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=Milan%20Manoj&fontSize=90&fontAlign=50&fontAlignY=40&desc=AI%20Developer%20%7C%20Full-Stack%20%7C%20Robotics%20Operator&descAlign=50&descAlignY=60&animation=twinkling"/>
-</div>
-
-<h1 align="center">
-  👋 Welcome to My Digital Universe
-</h1>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MilanM002005&label=Profile%20Views&color=blueviolet&style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-Kerala,%20India-blue?style=flat-square&logo=googlemaps" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI Robotics-brightgreen?style=flat-square" />
- 
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MilanM002005/MilanM002005/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
----
-
-## 🧠 About Me
-
-I design and build **real-world intelligent systems** — from **governed agentic AI** and **AI-powered web platforms** to **autonomous robots**.
-
-My work focuses on:
-- Control over AI decision-making
-- Safety, explainability, and deployment readiness
-- Bridging **software intelligence** with **physical systems**
-
----
-
-## 🚀 Active Projects
-
----
-
-### 🤖 Smart Delivery Robot
-Autonomous delivery robot focused on **navigation, sensing, and controlled decision-making**.
-
-- Sensor-based movement logic  
-- Real-world deployment mindset  
-- Safety-first control design  
-
----
-
-## 🧩 Technical Skill Set
-
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,r" />
+<h1>MILAN MANOJ</h1>
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vite" />
+<h3>AI ENGINEER | DATA SCIENCE | INTELLIGENT SYSTEMS</h3>
 
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" />
+<p><b>Engineering intelligence. Building solutions. Creating impact.</b></p>
 
-### AI & Data Science
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,supabase" />
-
-
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,ros,vscode,yolov8,figma" />
-
-</div>
-
----
-
-
-## 📈 Contribution Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MilanM002005&theme=github-dark" />
+<p>
+<a href="https://github.com/MilanM002005">
+<img src="https://img.shields.io/badge/GitHub-MilanM002005-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/FOCUS-AI%20ENGINEERING-635BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LOCATION-KERALA%2C%20INDIA-167D9A?style=for-the-badge" />
 </p>
 
+<p>
+<img src="https://komarev.com/ghpvc/?username=MilanM002005&amp;label=PROFILE%20VIEWS&amp;color=635BDB&amp;style=flat-square" />
+</p>
+
+</div>
+
+---
 
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<h3 align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
-</h3>
-e on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm **Milan Manoj**, an AI & Data Science Engineer passionate about developing intelligent applications and transforming technical ideas into practical solutions.
+
+My interests span Artificial Intelligence, Machine Learning, Data Science and Software Engineering. I enjoy exploring the complete journey of building intelligent systems — understanding problems, working with data, experimenting with models, and integrating solutions into real-world applications.
+
+**My engineering philosophy:** Build with purpose. Learn through experimentation. Improve through execution.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Core Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science & Analytics
+- AI-powered Applications
+- Intelligent Systems
+
+</td>
+<td width="50%" valign="top">
+
+### Engineering Approach
+
+- Problem-solving
+- Model experimentation
+- Data-driven development
+- System integration
+- Continuous improvement
+
+</td>
+</tr>
+</table>
+
+---
+
+## FEATURED ENGINEERING PROJECT
+
+### Smart Carrier Robot
+
+<sub>CAPSTONE PROJECT · AI & DATA SCIENCE · CIDRIE WORKSHOP</sub>
+
+An autonomous carrier robot developed as a collaborative engineering project under the AI & Data Science Department, with mentorship and workshop support from CIDRIE.
+
+**Key Engineering Milestones**
+
+- Autonomous movement without GPS dependency.
+- Human detection with automatic stopping when a person approaches.
+- Software-based wheel alignment correction to maintain straight movement.
+- Hardware and software integration with iterative testing and debugging.
+
+<sub>PROJECT STATUS: LEVEL 2 COMPLETED · CONTINUED DEVELOPMENT WITH JUNIOR TEAM MEMBERS</sub>
+
+I currently contribute as a mentor, helping the next generation of developers take the project towards a complete real-world product.
+
+---
+
+## TECHNOLOGY & ENGINEERING STACK
+
+### Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,r&amp;theme=dark" />
+</p>
+
+### AI · Machine Learning · Computer Vision
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&amp;theme=dark" />
+</p>
+
+### Web & Application Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vite,nodejs,express,django,flask&amp;theme=dark" />
+</p>
+
+### Databases & Cloud Platforms
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,supabase&amp;theme=dark" />
+</p>
+
+### Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ros&amp;theme=dark" />
+</p>
+
+---
+
+## GITHUB PERFORMANCE
+
+<div align="center">
+
+<a href="https://github.com/MilanM002005">
+<img width="70%" src="https://streak-stats.demolab.com?user=MilanM002005&theme=transparent&hide_border=true&ring=818CF8&fire=818CF8&currStreakLabel=818CF8" alt="GitHub contribution streak" />
+</a>
+
+</div>
+
+## CONTRIBUTION ACTIVITY
+
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MilanM002005/MilanM002005/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+
+</div>
+
+---
+
+## CURRENTLY EXPLORING
+
+- Advancing my understanding of Artificial Intelligence and Machine Learning.
+- Exploring AI engineering and intelligent application architectures.
+- Strengthening data analysis and model development capabilities.
+- Building practical projects that connect software with intelligence.
+- Learning through experimentation, implementation and collaboration.
+
+---
+
+## LET'S CONNECT
+
+Interested in AI, Data Science, Machine Learning, and collaborative engineering projects?
+
+Let's connect and exchange ideas.
+
+<div align="center">
+
+<a href="https://github.com/MilanM002005">
+<img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
+</a>
+
+<br/>
+<br/>
+
+**Milan Manoj**
+
+*AI & Data Science Engineer*
+
+<sub>THINK · DESIGN · BUILD · EVOLVE</sub>
+
+</div>
